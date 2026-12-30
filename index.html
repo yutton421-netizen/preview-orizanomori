@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>農家民宿おりざの森｜加美の母屋の宿</title>
+<meta name="description" content="宮城県加美郡加美町の農家民宿おりざの森。約120年前の農家の母屋に、毎日1組だけが泊まれる宿です。夕食はアイガモ農法のササニシキと合鴨料理。農家レストラン「ふみえはらはん」を併設。ご予約・お問い合わせはお電話で。">
+<meta name="theme-color" content="#1C2A22">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="農家民宿おりざの森｜加美の母屋の宿">
+<meta property="og:description" content="加美に建つ120年の母屋を、ひと組じめ。宮城県加美町、毎日1組限定の農家民宿です。ご予約はお電話で。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.45&amp;fp-y=.48">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231C2A22'/%3E%3Ctext x='32' y='45' font-size='38' font-family='serif' text-anchor='middle' fill='%23EDF1EC'%3Eお%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Zen+Old+Mincho:wght@500;700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "農家民宿おりざの森",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "宮城県",
+    "addressLocality": "加美郡加美町",
+    "streetAddress": "中嶋南田1番16"
+  },
+  "telephone": "080-5567-4280"
+}
+</script>
+<script>
+document.documentElement.classList.add('js');
+/* 写真が読み込めないとき、同じテーマの代替写真に差し替える */
+function swapPhoto(img, id) {
+  img.onerror = null;
+  if (img.parentNode.tagName === 'PICTURE') {
+    img.parentNode.querySelectorAll('source').forEach(function (s) { s.remove(); });
+  }
+  img.removeAttribute('srcset');
+  img.src = 'https://images.unsplash.com/photo-' + id + '?q=80&w=1200&auto=format&fit=crop';
+}
+</script>
+<style>
+/* ===== 変数 ===== */
+:root {
+  /* 色: 杉の緑（濃淡）＋ 水田の水の色 ＋ 弁柄（電話ボタン専用） */
+  --cedar: #1C2A22;
+  --cedar-deep: #141F19;
+  --cedar-mid: #4C5F53;
+  --water: #EDF1EC;
+  --water-dim: #D8E2DA;
+  --bengara: #9A3B2A;
+  --bengara-dark: #7F2E20;
+  --line-light: rgba(28, 42, 34, .24);
+  --line-dark: rgba(237, 241, 236, .28);
+  /* 書体 */
+  --serif: "Zen Old Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  /* 文字サイズ */
+  --fs-xl: 45px;
+  --fs-l: 32px;
+  --fs-h2: 26px;
+  --fs-h3: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+  /* 余白・形 */
+  --gutter: 20px;
+  --section: 96px;
+  --radius: 2px;
+  --container: 1100px;
+  --bar: 56px;
+  --photo-filter: saturate(.86) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-xl: 56px; --fs-l: 40px; --fs-h2: 32px; --fs-h3: 24px;
+    --gutter: 40px; --section: 120px;
+  }
+}
+
+/* ===== 基本 ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--cedar-deep); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: var(--cedar); background: var(--cedar-deep);
+  font: 400 var(--fs-body)/1.8 var(--sans);
+  padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom));
+}
+main { background: var(--water); }
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.4; letter-spacing: .08em; }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+img { display: block; width: 100%; height: 100%; object-fit: cover; filter: var(--photo-filter); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.nb { display: inline-block; }
+.tcy { display: inline-block; writing-mode: horizontal-tb; font-size: .72em; line-height: 1; letter-spacing: 0; margin-block: .1em .24em; }
+.container { max-width: calc(var(--container) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section-dark { background: var(--cedar); color: var(--water); }
+.sublabel {
+  display: block; margin-bottom: 16px;
+  font: 500 var(--fs-note)/1.4 var(--sans); letter-spacing: .16em; color: var(--cedar-mid);
+}
+.section-dark .sublabel { color: var(--water-dim); }
+.photo { overflow: hidden; background: var(--cedar-mid); }
+
+/* ===== 電話ボタン ===== */
+.tel-button {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 72px; padding: 12px 40px; border-radius: var(--radius);
+  background: var(--bengara); color: #fff; text-decoration: none; text-align: center;
+  font-weight: 500; line-height: 1.5; letter-spacing: .04em; transition: background-color .2s;
+}
+.tel-button:hover { background: var(--bengara-dark); }
+.tel-button:focus-visible { outline-color: var(--cedar); box-shadow: 0 0 0 4px var(--water); }
+.tel-button .number { font-family: var(--serif); font-size: var(--fs-h3); font-weight: 700; letter-spacing: .08em; line-height: 1.3; }
+
+/* ===== ヘッダー ===== */
+.site-header {
+  position: absolute; inset: 0 0 auto; z-index: 2;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: calc(8px + env(safe-area-inset-top)) var(--gutter) 8px; color: #fff;
+}
+.site-logo { font-family: var(--serif); font-weight: 700; letter-spacing: .12em; }
+.header-tel {
+  display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; margin-right: -8px;
+  font-size: 14px; text-underline-offset: 6px; text-decoration-thickness: 1px;
+}
+
+/* ===== ファーストビュー ===== */
+.hero {
+  position: relative; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden;
+  background: var(--cedar); color: #fff;
+}
+.hero-photo, .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-photo img { object-position: 32% 50%; transform-origin: 42% 48%; animation: slow-zoom 20s ease-out forwards; }
+@keyframes slow-zoom { to { transform: scale(1.08); } }
+.hero::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(20, 31, 25, .74) 0, rgba(20, 31, 25, .56) 36%, rgba(20, 31, 25, 0) 50%),
+    linear-gradient(to top, rgba(20, 31, 25, .94) 0, rgba(20, 31, 25, .8) 28%, rgba(20, 31, 25, 0) 46%);
+}
+.hero-title {
+  position: absolute; z-index: 1; top: calc(72px + env(safe-area-inset-top)); right: var(--gutter);
+  writing-mode: vertical-rl; display: flex; flex-direction: column; gap: 24px;
+  font-family: var(--serif); font-weight: 700;
+}
+.hero-name { font-size: var(--fs-xl); line-height: 1.1; letter-spacing: .14em; font-weight: 700; }
+.hero-name small { display: block; font-size: var(--fs-body); font-weight: 500; letter-spacing: .4em; line-height: 1.8; }
+.hero-catch { font-size: 24px; line-height: 1.7; letter-spacing: .1em; font-weight: 500; }
+.hero-catch > span { display: flex; align-items: center; }
+.hero-foot { position: absolute; z-index: 1; inset: auto var(--gutter) calc(24px + env(safe-area-inset-bottom)); }
+.hero-foot p { margin-bottom: 16px; }
+.hero-foot .tel-button { width: 100%; }
+.hero-foot .tel-button:focus-visible { outline-color: #fff; box-shadow: none; }
+
+/* ===== 選ばれる理由 ===== */
+.reason-head { padding-bottom: 64px; }
+.reason { display: grid; gap: 24px; }
+.reason + .reason { margin-top: 80px; }
+.reason .photo { aspect-ratio: 3 / 2; margin-right: var(--gutter); }
+.reason:nth-of-type(even) .photo { margin: 0 0 0 var(--gutter); }
+.reason-text { padding-inline: var(--gutter); }
+.reason-number {
+  display: flex; align-items: center; gap: 16px; margin-bottom: 16px;
+  font-family: var(--serif); font-size: var(--fs-l); font-weight: 500; line-height: 1;
+}
+.reason-number::after { content: ""; flex: 1; height: 1px; background: var(--line-light); }
+.reason h3 { margin-bottom: 16px; }
+
+/* ===== 宿の紹介 ===== */
+.stay { padding-top: 0; }
+.stay-cover { position: relative; height: 72vh; height: 72svh; min-height: 480px; max-height: 760px; background: var(--cedar-mid); }
+.stay-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, var(--cedar) 0, rgba(28, 42, 34, .72) 32%, rgba(28, 42, 34, 0) 72%); }
+.stay-heading { position: absolute; z-index: 1; inset: auto 0 0; }
+.stay-grid { display: grid; gap: 40px; padding-top: 40px; }
+.stay-wide { aspect-ratio: 4 / 3; }
+.stay-block h3 { margin-bottom: 16px; }
+
+/* ===== 宿泊案内 ===== */
+.guide-grid { display: grid; gap: 40px; }
+.guide-list { border-top: 1px solid var(--line-light); }
+.guide-list > div { display: grid; grid-template-columns: 5em 1fr; gap: 16px; padding-block: 16px; border-bottom: 1px solid var(--line-light); }
+.guide-list dt { color: var(--cedar-mid); }
+.guide-list .em { font-family: var(--serif); font-weight: 700; font-size: var(--fs-h3); line-height: 1.4; letter-spacing: .06em; }
+.note { margin-top: 16px; font-size: var(--fs-note); color: var(--cedar-mid); }
+.guide-lead p { margin-block: 24px; }
+
+/* ===== アクセス ===== */
+.access-grid { display: grid; gap: 40px; }
+.access address { margin-top: 24px; font-style: normal; }
+.access-links { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 16px; }
+.access-links a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.map { aspect-ratio: 4 / 3; background: var(--cedar-mid); }
+.map iframe { display: block; width: 100%; height: 100%; border: 0; filter: saturate(.7); }
+
+/* ===== よくある質問 ===== */
+.faq-grid { display: grid; gap: 40px; }
+.faq-item { border-bottom: 1px solid var(--line-light); }
+.faq-item:first-child { border-top: 1px solid var(--line-light); }
+.faq-item h3 { font-size: inherit; }
+.faq-button {
+  display: flex; justify-content: space-between; align-items: center; gap: 24px; width: 100%; min-height: 72px;
+  padding: 16px 0; border: 0; background: none; color: inherit; text-align: left; cursor: pointer;
+  font: 700 18px/1.5 var(--serif); letter-spacing: .06em;
+}
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 50%; left: 0; width: 100%; height: 1px; background: currentColor; transition: transform .3s; }
+.faq-mark::after { transform: rotate(90deg); }
+[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 40px 24px 0; }
+.faq-answer a { padding-block: 8px; text-underline-offset: 6px; }
+.js .faq-answer[hidden] { display: none; }
+
+/* ===== 最終CTA ===== */
+.final { position: relative; overflow: hidden; padding-block: 120px; background: var(--cedar); color: #fff; }
+.final > img { position: absolute; inset: 0; }
+.final::after { content: ""; position: absolute; inset: 0; background: rgba(20, 31, 25, .64); }
+.final-inner { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 40px; }
+.final h2 { writing-mode: vertical-rl; font-size: var(--fs-l); line-height: 1.7; letter-spacing: .12em; font-weight: 500; }
+.final h2 > span { display: flex; align-items: center; }
+.final .tel-button { width: 100%; max-width: 480px; min-height: 88px; }
+.final .tel-button:focus-visible { outline-color: #fff; box-shadow: none; }
+
+/* ===== フッター ===== */
+.site-footer { background: var(--cedar-deep); color: var(--water); padding-block: 64px 40px; }
+.footer-name { font-family: var(--serif); font-weight: 700; font-size: var(--fs-h3); letter-spacing: .12em; margin-bottom: 16px; }
+.footer-name small { display: block; font-size: var(--fs-note); font-weight: 500; }
+.site-footer a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.footer-small { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line-dark); font-size: var(--fs-note); color: var(--water-dim); }
+.footer-credit { margin-top: 24px; font-size: 11px; line-height: 1.7; color: #96A59A; }
+
+/* ===== スマホ固定バー ===== */
+.call-bar {
+  position: fixed; z-index: 10; inset: auto 0 0; padding-bottom: env(safe-area-inset-bottom);
+  background: var(--bengara); color: #fff; visibility: hidden; transform: translateY(100%);
+  transition: transform .3s, visibility .3s;
+}
+.call-bar.is-visible { visibility: visible; transform: none; }
+.call-bar a { display: flex; align-items: center; justify-content: center; gap: 16px; height: var(--bar); font-weight: 500; text-decoration: none; letter-spacing: .06em; }
+.call-bar a:focus-visible { outline-offset: -6px; }
+
+/* ===== フェードイン ===== */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: var(--delay, 0s); }
+.js .reveal.is-shown { opacity: 1; transform: none; }
+
+/* ===== 768px以上 ===== */
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+  .call-bar { display: none; }
+  .hero-title { top: 104px; right: calc(var(--gutter) + 16px); gap: 40px; }
+  .hero-catch { font-size: 32px; }
+  .hero-foot { inset: auto auto 56px var(--gutter); }
+  .hero-foot .tel-button { width: auto; min-width: 360px; }
+  .reason { grid-template-columns: 58fr 42fr; align-items: center; gap: 0; }
+  .reason + .reason { margin-top: 96px; }
+  .reason .photo { margin: 0; }
+  .reason:nth-of-type(even) { grid-template-columns: 42fr 58fr; }
+  .reason:nth-of-type(even) .photo { order: 2; margin: 0; }
+  .reason-text { padding-inline: 40px; }
+  .stay-grid { grid-template-columns: 5fr 7fr; gap: 64px 40px; padding-top: 64px; align-items: start; }
+  .stay-side { grid-row: span 2; }
+  .guide-grid, .access-grid, .faq-grid { grid-template-columns: 5fr 7fr; gap: 64px; }
+  .final { padding-block: 160px; }
+}
+@media (min-width: 768px) and (min-aspect-ratio: 1/1) {
+  .hero-photo img { object-position: 50% 50%; }
+  .hero::after {
+    background:
+      linear-gradient(to left, rgba(20, 31, 25, .82) 0, rgba(20, 31, 25, .6) 28%, rgba(20, 31, 25, 0) 48%),
+      linear-gradient(to top, rgba(20, 31, 25, .9) 0, rgba(20, 31, 25, .62) 26%, rgba(20, 31, 25, 0) 48%),
+      linear-gradient(to bottom, rgba(20, 31, 25, .6) 0, rgba(20, 31, 25, 0) 20%);
+  }
+}
+/* ===== 1024px以上 ===== */
+@media (min-width: 1024px) {
+  .hero-title { right: max(80px, calc((100vw - var(--container)) / 2)); gap: 56px; }
+  .hero-catch { font-size: var(--fs-l); }
+  .hero-foot { left: max(40px, calc((100vw - var(--container)) / 2)); }
+  .reason-text { padding-inline: 64px max(40px, calc((100vw - var(--container)) / 2)); }
+  .reason:nth-of-type(even) .reason-text { padding-inline: max(40px, calc((100vw - var(--container)) / 2)) 64px; }
+  .stay-grid { column-gap: 96px; }
+  .guide-grid, .access-grid, .faq-grid { gap: 96px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <span class="site-logo">おりざの森</span>
+  <a class="header-tel" href="tel:08055674280">電話する</a>
+</header>
+
+<main>
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero" aria-label="農家民宿おりざの森">
+    <picture class="hero-photo">
+      <source media="(min-width: 768px) and (min-aspect-ratio: 1/1)" srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=75&amp;w=1200&amp;h=750&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.5&amp;fp-y=.49 1200w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=70&amp;w=2000&amp;h=1250&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.5&amp;fp-y=.49 2000w" sizes="100vw">
+      <img src="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=75&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=75&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=70&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="max(100vw, 75vh)" width="1200" height="1600" loading="eager" fetchpriority="high" alt="田植えを終えた水田の向こうに、瓦屋根の古い農家と霧のかかる山が見える風景" onerror="swapPhoto(this,'1573170414047-aaea899af389')">
+    </picture>
+    <div class="hero-title">
+      <h1 class="hero-name"><small>農家民宿</small>おりざの森</h1>
+      <p class="hero-catch"><span>加美に建つ</span><span><span class="tcy">120</span>年の母屋を、</span><span>ひと組じめ。</span></p>
+    </div>
+    <div class="hero-foot">
+      <p><span class="nb">宮城県加美町、</span><span class="nb">約120年前の農家の母屋。</span><br><span class="nb">泊まれるのは毎日1組だけの</span><span class="nb">農家民宿です。</span></p>
+      <a class="tel-button" href="tel:08055674280">電話で予約・問い合わせる<span class="number">080-5567-4280</span></a>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section" aria-labelledby="reason-title">
+    <div class="container reason-head reveal">
+      <span class="sublabel" lang="en">REASON</span>
+      <h2 id="reason-title"><span class="nb">1日1組だから、</span><span class="nb">母屋の時間を</span><span class="nb">誰とも分けない。</span></h2>
+    </div>
+    <article class="reason">
+      <div class="photo reveal"><img src="https://images.unsplash.com/photo-1548293705-42e8d566829d?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1548293705-42e8d566829d?q=75&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1548293705-42e8d566829d?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 768px) 58vw, 100vw" width="1200" height="800" loading="lazy" alt="黒い板壁の建物から、飛び石の続く緑の庭を眺めた景色" onerror="swapPhoto(this,'1465268404450-2c66337bea6c')"></div>
+      <div class="reason-text reveal" style="--delay:.1s">
+        <p class="reason-number">01</p>
+        <h3><span class="nb">今日の客は、</span><span class="nb">自分たちだけ。</span></h3>
+        <p>おりざの森が迎えるのは、毎日1組だけ。母屋を使うのは、その日のひと組だけです。ほかの宿泊客と顔を合わせることはありません。</p>
+      </div>
+    </article>
+    <article class="reason">
+      <div class="photo reveal"><img src="https://images.unsplash.com/photo-1560931607-18ef1c47f765?rect=720,1640,1140,760&amp;q=80&amp;w=1140&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?rect=720,1640,1140,760&amp;q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?rect=720,1640,1140,760&amp;q=80&amp;w=1140&amp;auto=format&amp;fit=crop 1140w" sizes="(min-width: 768px) 58vw, 100vw" width="1140" height="760" loading="lazy" alt="黒い瓦屋根と白い漆喰壁が重なる、田んぼ沿いの古い農家" onerror="swapPhoto(this,'1548293705-42e8d566829d')"></div>
+      <div class="reason-text reveal" style="--delay:.1s">
+        <p class="reason-number">02</p>
+        <h3><span class="nb">約120年前の</span><span class="nb">農家の母屋で、眠る。</span></h3>
+        <p>建物は、約120年前の農家の母屋です。農家の暮らしがあった家が、今は宿になりました。その家で、加美の夜を過ごせます。</p>
+      </div>
+    </article>
+    <article class="reason">
+      <div class="photo reveal"><img src="https://images.unsplash.com/photo-1516684732162-798a0062be99?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.64" srcset="https://images.unsplash.com/photo-1516684732162-798a0062be99?q=75&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.64 800w, https://images.unsplash.com/photo-1516684732162-798a0062be99?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.64 1200w" sizes="(min-width: 768px) 58vw, 100vw" width="1200" height="800" loading="lazy" alt="黒い茶碗に盛られた、つやのある炊きたての白いご飯" onerror="swapPhoto(this,'1586201375761-83865001e31c')"></div>
+      <div class="reason-text reveal" style="--delay:.1s">
+        <p class="reason-number">03</p>
+        <h3><span class="nb">夕食は、合鴨と育った</span><span class="nb">ササニシキ。</span></h3>
+        <p>米は、田んぼに合鴨を放すアイガモ農法のササニシキ。一緒に並ぶのは、合鴨料理です。</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section section-dark stay" aria-labelledby="stay-title">
+    <div class="stay-cover">
+      <img src="https://images.unsplash.com/photo-1465268404450-2c66337bea6c?q=70&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1465268404450-2c66337bea6c?q=70&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1465268404450-2c66337bea6c?q=70&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="100vw" width="1600" height="1068" loading="lazy" alt="穂が出そろい、風に揺れる一面の田んぼ" onerror="swapPhoto(this,'1573170414047-aaea899af389')">
+      <div class="stay-heading container reveal">
+        <span class="sublabel" lang="en">STAY</span>
+        <h2 id="stay-title"><span class="nb">中嶋南田の集落に、</span><span class="nb">泊まれる農家がある。</span></h2>
+      </div>
+    </div>
+    <div class="container stay-grid">
+      <div class="stay-block reveal">
+        <h3>農家民宿 おりざの森</h3>
+        <p>加美町の中嶋南田にある農家民宿です。<span class="nb">2001年</span>にオープンしました。農家の母屋を宿にしています。</p>
+      </div>
+      <div class="stay-side reveal" style="--delay:.1s">
+        <div class="photo stay-wide"><img src="https://images.unsplash.com/photo-1454372369986-b0d6e0800ea5?q=75&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.6&amp;fp-y=.5" srcset="https://images.unsplash.com/photo-1454372369986-b0d6e0800ea5?q=75&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.6&amp;fp-y=.5 800w, https://images.unsplash.com/photo-1454372369986-b0d6e0800ea5?q=75&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.6&amp;fp-y=.5 1200w" sizes="(min-width: 768px) 56vw, 100vw" width="1200" height="900" loading="lazy" alt="緑を映す水面に浮かび、くちばしから水を滴らせる茶色い鴨" onerror="swapPhoto(this,'1488379851933-79d1398a112b')"></div>
+      </div>
+      <div class="stay-block reveal">
+        <h3><span class="nb">農家レストラン</span><span class="nb">「ふみえはらはん」</span></h3>
+        <p>おりざの森に併設の農家レストランです。泊まる場所のすぐそばに、食べる場所があります。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section" aria-labelledby="guide-title">
+    <div class="container guide-grid">
+      <div class="guide-lead reveal">
+        <span class="sublabel" lang="en">GUIDE</span>
+        <h2 id="guide-title"><span class="nb">予約は電話1本。</span><span class="nb">その日の宿が</span><span class="nb">決まります。</span></h2>
+        <p>ご予約はお電話で承ります。泊まりたい日を決めて、おかけください。料金も、その電話でお尋ねください。</p>
+        <a class="tel-button" href="tel:08055674280">電話で予約・問い合わせる<span class="number">080-5567-4280</span></a>
+      </div>
+      <div class="reveal" style="--delay:.1s">
+        <dl class="guide-list">
+          <div><dt>宿泊</dt><dd class="em">1日1組限定</dd></div>
+          <div><dt>夕食</dt><dd>アイガモ農法のササニシキと合鴨料理</dd></div>
+          <div><dt>料金</dt><dd>お電話でお問い合わせください</dd></div>
+          <div><dt>到着と出発</dt><dd>チェックイン 16:30<br>チェックアウト 10:00</dd></div>
+        </dl>
+        <p class="note">時刻は宮城県公式ページの掲載値です。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-dark access" aria-labelledby="access-title">
+    <div class="container access-grid">
+      <div class="reveal">
+        <span class="sublabel" lang="en">ACCESS</span>
+        <h2 id="access-title"><span class="nb">めざすのは、</span><span class="nb">加美町中嶋南田。</span></h2>
+        <address>〒981-4315<br><span class="nb">宮城県加美郡加美町</span><span class="nb">中嶋南田1番16</span></address>
+        <div class="access-links">
+          <a href="tel:08055674280">080-5567-4280</a>
+          <a href="https://maps.google.com/maps?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E5%8A%A0%E7%BE%8E%E9%83%A1%E5%8A%A0%E7%BE%8E%E7%94%BA%E4%B8%AD%E5%B6%8B%E5%8D%97%E7%94%B01%E7%95%AA16" target="_blank" rel="noopener">Googleマップで開く</a>
+        </div>
+      </div>
+      <div class="map reveal" style="--delay:.1s">
+        <iframe src="https://maps.google.com/maps?q=%E5%AE%AE%E5%9F%8E%E7%9C%8C%E5%8A%A0%E7%BE%8E%E9%83%A1%E5%8A%A0%E7%BE%8E%E7%94%BA%E4%B8%AD%E5%B6%8B%E5%8D%97%E7%94%B01%E7%95%AA16&amp;output=embed" title="おりざの森（宮城県加美郡加美町中嶋南田1番16）の地図" width="800" height="600" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div class="reveal">
+        <span class="sublabel" lang="en">FAQ</span>
+        <h2 id="faq-title"><span class="nb">電話の前に、</span><span class="nb">気になる3つのこと。</span></h2>
+      </div>
+      <div class="reveal" style="--delay:.1s">
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればよいですか<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>お電話でご予約ください。予約の窓口は電話のみです。番号は<a class="nb" href="tel:08055674280">080-5567-4280</a>です。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-2">夕食はどんな料理ですか<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>アイガモ農法のササニシキと、合鴨料理です。田んぼに合鴨を放して育てた米を、合鴨と一緒に味わえます。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-3">宿泊料金はいくらですか<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>お電話でお問い合わせください。このページには料金を載せていないため、ご予約の際に直接ご確認ください。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="final" aria-labelledby="final-title">
+    <img src="https://images.unsplash.com/photo-1560931607-18ef1c47f765?rect=0,500,3024,1500&amp;q=70&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?rect=0,500,3024,1500&amp;q=70&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?rect=0,500,3024,1500&amp;q=70&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 768px) 100vw, 200vw" width="1600" height="794" loading="lazy" alt="杉林の奥に、霧をまとった山並みが重なる里の景色" onerror="swapPhoto(this,'1573170414047-aaea899af389')">
+    <div class="container final-inner reveal">
+      <h2 id="final-title"><span>加美に建つ</span><span><span class="tcy">120</span>年の母屋を、</span><span>ひと組じめ。</span></h2>
+      <a class="tel-button" href="tel:08055674280">電話で予約・問い合わせる<span class="number">080-5567-4280</span></a>
+    </div>
+  </section>
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name"><small>農家民宿</small>おりざの森</p>
+    <p>〒981-4315 <span class="nb">宮城県加美郡加美町</span><span class="nb">中嶋南田1番16</span></p>
+    <a href="tel:08055674280">080-5567-4280</a>
+    <p class="footer-small">このサイトは農家民宿おりざの森の紹介ページです。写真はイメージです。</p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ固定バー -->
+<div class="call-bar" id="call-bar">
+  <a href="tel:08055674280">電話する</a>
+</div>
+
+<script>
+(function () {
+  /* アコーディオン（JavaScriptが動かない環境では全文を表示） */
+  document.querySelectorAll('.faq-button').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    answer.hidden = button.getAttribute('aria-expanded') !== 'true';
+    button.addEventListener('click', function () {
+      var open = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!open));
+      answer.hidden = open;
+    });
+  });
+
+  var items = document.querySelectorAll('.reveal');
+  var bar = document.getElementById('call-bar');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  /* フェードイン */
+  var fade = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-shown');
+      fade.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  items.forEach(function (el) { fade.observe(el); });
+
+  /* 固定バーはファーストビューを過ぎてから表示 */
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[0].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
